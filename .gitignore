@@ -1,0 +1,12 @@
+venv/
+data/
+plantvillage dataset/
+real_photos/
+other_photos/
+app_assets/
+__pycache__/
+.DS_Store
+*.keras
+*.joblib
+fieldguard_dynamic.tflite
+fieldguard_fp16.tflite
