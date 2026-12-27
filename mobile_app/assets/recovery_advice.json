@@ -1,0 +1,188 @@
+{
+  "Pepper,_bell___Bacterial_spot": {
+    "name": "Bell Pepper - Bacterial Spot",
+    "symptoms": "Small dark water-soaked spots on leaves, turning brown with yellow halo; leaves may drop.",
+    "treatment": "Remove and destroy infected leaves. Copper-based bactericide can help early on (confirm product and dose with local agri officer).",
+    "prevention": "Use disease-free seed, avoid overhead watering, rotate crops, do not work in the field when plants are wet."
+  },
+  "Pepper,_bell___healthy": {
+    "name": "Bell Pepper - Healthy",
+    "symptoms": "No disease signs.",
+    "treatment": "No treatment needed.",
+    "prevention": "Keep good spacing, balanced fertilizer, regular scouting."
+  },
+  "Potato___Early_blight": {
+    "name": "Potato - Early Blight",
+    "symptoms": "Brown spots with concentric rings (target-like) on older leaves first.",
+    "treatment": "Remove badly infected leaves. Protectant fungicide may be needed (confirm with local agri officer).",
+    "prevention": "Crop rotation, balanced nutrition (weak plants get it more), avoid overhead irrigation, clean up crop residue."
+  },
+  "Potato___Late_blight": {
+    "name": "Potato - Late Blight",
+    "symptoms": "Dark, water-soaked patches on leaves, white mold underside in humid weather; spreads very fast.",
+    "treatment": "ACT QUICKLY: remove infected plants, contact agri officer immediately for fungicide advice. Can destroy a crop in days.",
+    "prevention": "Certified seed tubers, avoid wet foliage, hill up soil, monitor weather (cool and humid is high risk)."
+  },
+  "Potato___healthy": {
+    "name": "Potato - Healthy",
+    "symptoms": "No disease signs.",
+    "treatment": "No treatment needed.",
+    "prevention": "Regular scouting, good drainage, certified seed."
+  },
+  "Tomato___Bacterial_spot": {
+    "name": "Tomato - Bacterial Spot",
+    "symptoms": "Small dark greasy spots on leaves and fruit, may have yellow halo.",
+    "treatment": "Remove infected leaves; copper-based spray may help (confirm with local agri officer).",
+    "prevention": "Clean seed, avoid overhead watering, crop rotation, disinfect tools."
+  },
+  "Tomato___Early_blight": {
+    "name": "Tomato - Early Blight",
+    "symptoms": "Brown spots with concentric rings on lower/older leaves, yellowing around spots.",
+    "treatment": "Remove lower infected leaves; protectant fungicide if spreading (confirm with local agri officer).",
+    "prevention": "Mulch to stop soil splash, stake plants for airflow, rotate crops."
+  },
+  "Tomato___Late_blight": {
+    "name": "Tomato - Late Blight",
+    "symptoms": "Large irregular grey-brown patches, white fuzzy growth underneath in humid weather.",
+    "treatment": "ACT QUICKLY: remove and destroy infected plants, get fungicide advice from agri officer urgently.",
+    "prevention": "Avoid wet foliage, good spacing, resistant varieties, watch weather."
+  },
+  "Tomato___Leaf_Mold": {
+    "name": "Tomato - Leaf Mold",
+    "symptoms": "Pale yellow spots on top of leaf, olive-grey mold underneath.",
+    "treatment": "Improve airflow, remove infected leaves, fungicide if severe (confirm with local agri officer).",
+    "prevention": "Reduce humidity, avoid crowding, water at the base."
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "name": "Tomato - Septoria Leaf Spot",
+    "symptoms": "Many small round spots with grey centers and dark edges, mostly on lower leaves.",
+    "treatment": "Remove infected leaves; protectant fungicide if spreading (confirm with local agri officer).",
+    "prevention": "Mulch, avoid overhead watering, rotate crops, remove crop debris."
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "name": "Tomato - Spider Mites",
+    "symptoms": "Tiny yellow stippling on leaves, fine webbing underneath, leaves dry and bronze in hot dry weather.",
+    "treatment": "Spray water on leaf undersides; miticide only if heavy (confirm with local agri officer).",
+    "prevention": "Avoid dusty/water-stressed plants, scout leaf undersides regularly."
+  },
+  "Tomato___Target_Spot": {
+    "name": "Tomato - Target Spot",
+    "symptoms": "Brown spots with concentric rings, can look like early blight; also on fruit.",
+    "treatment": "Remove infected leaves; fungicide if spreading (confirm with local agri officer).",
+    "prevention": "Good airflow, avoid wet leaves, crop rotation."
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "name": "Tomato - Yellow Leaf Curl Virus",
+    "symptoms": "Leaves curl upward and turn yellow, plant stunted. Spread by whiteflies.",
+    "treatment": "No cure. Remove infected plants, control whiteflies (confirm method with local agri officer).",
+    "prevention": "Insect-proof nets for nurseries, yellow sticky traps, resistant varieties."
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "name": "Tomato - Mosaic Virus",
+    "symptoms": "Mottled light/dark green mosaic pattern, distorted leaves.",
+    "treatment": "No cure. Remove and destroy infected plants.",
+    "prevention": "Wash hands and disinfect tools, clean seed, do not smoke/handle tobacco near plants."
+  },
+  "Tomato___healthy": {
+    "name": "Tomato - Healthy",
+    "symptoms": "No disease signs.",
+    "treatment": "No treatment needed.",
+    "prevention": "Regular scouting, balanced fertilizer, good airflow."
+  },
+  "Rice___Bacterial_Leaf_Blight": {
+    "name": "Rice - Bacterial Leaf Blight",
+    "symptoms": "Water-soaked to yellow-orange stripes starting from leaf tips/edges, leaves dry and whiten.",
+    "treatment": "Drain excess water, stop extra nitrogen. Bactericide/copper options exist, but confirm product and dose with local agri officer.",
+    "prevention": "Certified seed, resistant varieties, balanced fertilizer (avoid heavy nitrogen), clean field bunds and residue."
+  },
+  "Rice___Brown_Spot": {
+    "name": "Rice - Brown Spot",
+    "symptoms": "Oval brown spots with grey centre on leaves; common in weak, nutrient-poor crop.",
+    "treatment": "Correct nutrition (soil test), fungicide only if severe (confirm with local agri officer).",
+    "prevention": "Treated healthy seed, balanced fertilizer including potash, proper water management."
+  },
+  "Rice___Healthy_Rice_Leaf": {
+    "name": "Rice - Healthy",
+    "symptoms": "No disease signs.",
+    "treatment": "No treatment needed.",
+    "prevention": "Regular scouting, balanced fertilizer, good water management."
+  },
+  "Rice___Leaf_Blast": {
+    "name": "Rice - Leaf Blast",
+    "symptoms": "Diamond/spindle shaped spots with grey centre and brown edge; can kill leaves and spread fast.",
+    "treatment": "Act early: stop extra nitrogen, consult agri officer promptly for fungicide advice.",
+    "prevention": "Resistant varieties, avoid excess nitrogen, treated seed, avoid very dense planting."
+  },
+  "Rice___Leaf_scald": {
+    "name": "Rice - Leaf Scald",
+    "symptoms": "Large lesions starting at leaf tip/edge with alternating light and dark bands, leaf looks scalded.",
+    "treatment": "Reduce nitrogen, confirm diagnosis and any spray with local agri officer.",
+    "prevention": "Clean seed, avoid excess nitrogen, remove crop residue."
+  },
+  "Rice___Sheath_Blight": {
+    "name": "Rice - Sheath Blight",
+    "symptoms": "Oval greenish-grey lesions on leaf sheath near water level, spreading upward.",
+    "treatment": "Reduce plant density and nitrogen, drain if possible, fungicide only on agri officer advice.",
+    "prevention": "Proper spacing, balanced nitrogen, remove weeds/residue, clean bunds."
+  },
+  "Chilli___Bacterial_Spot": {
+    "name": "Chilli - Bacterial Spot",
+    "symptoms": "Small water-soaked spots turning brown, yellow halo, leaves may drop.",
+    "treatment": "Remove infected leaves; copper-based spray may help early (confirm with local agri officer).",
+    "prevention": "Clean seed, avoid overhead watering, do not work in wet field, rotate crops."
+  },
+  "Chilli___Cercospora_Leaf_Spot": {
+    "name": "Chilli - Cercospora Leaf Spot (frogeye)",
+    "symptoms": "Round spots with grey-white centre and dark border; heavy infection causes leaf drop.",
+    "treatment": "Remove infected leaves; fungicide if spreading (confirm with local agri officer).",
+    "prevention": "Crop rotation, good spacing and airflow, avoid wet leaves, clean crop residue."
+  },
+  "Chilli___Curl_Virus": {
+    "name": "Chilli - Leaf Curl Virus",
+    "symptoms": "Leaves curl upward, shrink and thicken, plant stunted, poor fruiting. Spread by whiteflies/thrips.",
+    "treatment": "No cure. Remove and destroy infected plants early; control whiteflies/thrips (confirm method with local agri officer).",
+    "prevention": "Insect-proof nursery nets, yellow sticky traps, healthy seedlings, remove weeds."
+  },
+  "Chilli___Healthy_Leaf": {
+    "name": "Chilli - Healthy",
+    "symptoms": "No disease signs.",
+    "treatment": "No treatment needed.",
+    "prevention": "Regular scouting, balanced fertilizer, good airflow."
+  },
+  "Chilli___Nutrition_Deficiency": {
+    "name": "Chilli - Nutrient Deficiency (not a disease)",
+    "symptoms": "Yellowing, pale or discoloured leaves. A photo cannot tell which nutrient is missing.",
+    "treatment": "Do a soil test and follow the recommendation; check water and drainage too.",
+    "prevention": "Balanced fertilizer based on soil test, organic matter, proper irrigation."
+  },
+  "Chilli___Powdery_Mildew": {
+    "name": "Chilli - Powdery Mildew",
+    "symptoms": "White powdery growth on leaves, yellowing and leaf drop.",
+    "treatment": "Remove badly affected leaves; fungicide if spreading (confirm with local agri officer).",
+    "prevention": "Good airflow, avoid overcrowding, scout regularly in dry humid weather."
+  },
+  "Cotton___Bacterial_Blight": {
+    "name": "Cotton - Bacterial Blight",
+    "symptoms": "Angular water-soaked leaf spots turning brown, may spread to veins, stems and bolls.",
+    "treatment": "Confirm with local agri officer; copper-based options may be advised.",
+    "prevention": "Certified/treated seed, resistant varieties, avoid working in wet fields, clean residue."
+  },
+  "Cotton___Curl_Virus": {
+    "name": "Cotton - Leaf Curl Virus (EXPERIMENTAL, less reliable)",
+    "symptoms": "Leaf curling, thickened veins, small leaf-like outgrowths under leaf, stunted plant. Spread by whitefly.",
+    "treatment": "No cure. Remove infected plants early, control whitefly (confirm method with local agri officer).",
+    "prevention": "Resistant varieties, whitefly monitoring and control, remove weeds."
+  },
+  "Cotton___Fusarium_Wilt": {
+    "name": "Cotton - Fusarium Wilt (EXPERIMENTAL, less reliable)",
+    "symptoms": "Yellowing and wilting, stem shows brown discolouration inside. Soil-borne.",
+    "treatment": "No effective cure once infected. Confirm with agri officer.",
+    "prevention": "Resistant varieties, crop rotation, avoid waterlogging, clean tools and residue."
+  },
+  "Cotton___Healthy": {
+    "name": "Cotton - Healthy",
+    "symptoms": "No disease signs.",
+    "treatment": "No treatment needed.",
+    "prevention": "Regular scouting, balanced fertilizer, whitefly monitoring."
+  }
+}
