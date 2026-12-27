@@ -7,6 +7,8 @@ app_assets/
 __pycache__/
 .DS_Store
 *.keras
+!fieldguard_model_v2.keras
+!fieldguard_model_v3.keras
 *.joblib
 fieldguard_dynamic.tflite
 fieldguard_fp16.tflite
